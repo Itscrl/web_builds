@@ -1,0 +1,2 @@
+# Pilcrow Rounded
+Designer: Indian Type Foundry / Satya Rajpurohit. Official distribution: https://www.fontshare.com/fonts/pilcrow-rounded . License: ITF Free Font License, https://www.fontshare.com/licenses/itf-ffl . Official CSS: https://api.fontshare.com/v2/css?f[]=pilcrow-rounded@400,500,700&display=swap . Files used only as embedded webfonts for this website, not sold as a font product. For another project obtain fonts and current terms directly from Fontshare.
