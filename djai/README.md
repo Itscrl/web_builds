@@ -1,46 +1,56 @@
-# Djai portfolio
+# Djai — Visual Artist Portfolio
 
-Static art portfolio for Djai, a visual artist from Albay. This is the selected final one-page version of the project, with ten artwork images, a category filter, a full-image dialog and light/dark appearance.
+> **Live Preview:** [Open Deployed Site](https://link.o2m8solutions.com/preview/95SwRK7AvSA6G3zMZWCi)
 
-This version has no inquiry database, booking form, payment processor or CRM backend. The older Node/SQLite studio application is a separate project and is not included here.
+Static one-page portfolio for **Djai**, a visual artist from Albay showcasing paintings, murals, wearable art, and art objects. Built with zero-dependency HTML, CSS, and vanilla JavaScript.
 
-## Preview
+---
 
-Install Node.js, then run from this repository:
+## Key Features
+
+- **Curated 10-Piece Catalog**: Three paintings, two murals, two wearable art pieces, and three art objects served as optimized WebP assets (`images/01-painting.webp` through `images/10-object.webp`).
+- **Interactive Category Filtering**: Client-side filtering across all four artwork disciplines with live status updates.
+- **Accessible Lightbox Viewer**: Full-image modal dialog supporting keyboard navigation (`ArrowLeft`, `ArrowRight`, `Escape`), focus containment, and focus restoration.
+- **Light & Dark Theme Persistence**: Remembers user appearance choice across reloads with early head theme initialization to prevent flash of unstyled content.
+- **Responsive Navigation & Motion Preferences**: Mobile menu with `aria-expanded` state management and `prefers-reduced-motion` support.
+- **Pure Static Architecture**: Zero npm dependencies, no backend/database, and direct external contact links to the artist's real destinations.
+
+## Tech Stack
+
+- **Frontend**: Semantic HTML5, modular CSS3 (custom properties, responsive grid, embedded Fraunces & DM Sans fonts), vanilla ES JavaScript
+- **Build & Tooling**: Node.js native scripts (`tools/prepare-assets.mjs`, `tools/serve.mjs`, `tools/build-ghl.mjs`, `tools/verify.mjs`)
+- **Deployment Target**: O2M8 / GoHighLevel custom-code release pipeline and standard static hosting
+
+## Local Preview
+
+Requires **Node.js** (no package installation needed). From the `djai/` directory:
 
 ```powershell
 node tools/serve.mjs
 ```
 
-Open `http://127.0.0.1:4197`. Stop with Ctrl+C. No npm packages are required. The static files can also be served by a standard static host.
+Open `http://127.0.0.1:4197` (press `Ctrl+C` to stop). Set `DJAI_PORT` to use a custom port.
 
-## Edit and rebuild
+## Edit, Rebuild, and Verify
 
-Edit markup in `source/body.html`, early theme setup in `source/head.html`, styles in `styles.css` and interaction code in `script.js`. Rebuild the standalone entry page with:
-
-```powershell
-node tools/prepare-assets.mjs
-```
-
-`index.html`, `styles.css`, `script.js` and `images/` are the standalone runtime files. Source templates and helpers are retained so the page is maintainable. Builder handoff output, private records, downloaded archives and delivery ZIPs are excluded from source history.
-
-## Check the source
+Edit page markup in `source/body.html`, head script in `source/head.html`, styling in `styles.css`, and interaction logic in `script.js`.
 
 ```powershell
+# Rebuild standalone index.html from source templates
 node tools/prepare-assets.mjs
+
+# Run all 8 automated source and deployment-mapping checks
 node tools/verify.mjs
 ```
 
-The verifier creates its own ignored temporary QA directory, checks the ten-image catalog, source references and builder URL mapping, and rejects missing/unsafe media maps. It also writes ignored preview output. No existing QA folder, browser profile or source archive is required.
+The verifier validates the 10-image catalog, category counts, one-page anchor integrity, caption conventions, CSV media mapping, and rejection of missing, duplicate, or unsafe URLs.
 
-See [the case study](docs/CASE_STUDY.md) for the scope, verification evidence and remaining browser checks. Passing these checks does not certify accessibility or a live deployment.
+## Scope & Documentation
 
-## Artwork and font credits
+- This static showcase has no inquiry database, booking backend, payment processor, or CRM integration.
+- See [docs/CASE_STUDY.md](docs/CASE_STUDY.md) for engineering decisions, verification history, and Chrome browser review evidence.
+- Builder handoff outputs (`gohighlevel/`), temporary QA scratch folders (`qa/`), and delivery ZIP archives are excluded from version control.
 
-Artwork belongs to the artist. The public portfolio use was approved for this project. `reference/asset-provenance.json` records image origins, and `reference/artwork-data.json` is the selected image catalog. DM Sans and Fraunces notices are preserved under `reference/licenses/`; embedded font data is already included in the source. This repository does not grant a new blanket license over the artwork.
+## Artwork & Font Attribution
 
-## Deployment scope
-
-This is a public source release, not evidence of a live deployment. For static hosting, serve only the four runtime paths above. The optional builder conversion uses `media-url-map.csv` and `tools/build-ghl.mjs`; it produces separate ignored output and does not upload or publish anything.
-
-The README's commands are relative to this repository and do not depend on the original author's machine paths.
+All artwork belongs to **Djai**. Public portfolio display was approved for this project; this repository does not grant a blanket reuse license over the artwork. See `reference/asset-provenance.json`, `reference/artwork-data.json`, and font licenses under `reference/licenses/` (`dmsans-OFL.txt`, `fraunces-OFL.txt`).
