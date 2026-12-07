@@ -1,0 +1,254 @@
+[
+  {
+    "output": "assets\\site\\ribs.webp",
+    "source": "e1706e0d458a0fd784190cb16841ff53.jpg",
+    "size": [
+      1080,
+      810
+    ],
+    "bytes": 132416
+  },
+  {
+    "output": "assets\\site\\ribs-small.webp",
+    "source": "e1706e0d458a0fd784190cb16841ff53.jpg",
+    "size": [
+      560,
+      420
+    ],
+    "bytes": 50778
+  },
+  {
+    "output": "assets\\site\\smoked-belly.webp",
+    "source": "5e84372d8c97c4729b197b0c12286dc1.jpg",
+    "size": [
+      710,
+      762
+    ],
+    "bytes": 66314
+  },
+  {
+    "output": "assets\\site\\smoked-belly-small.webp",
+    "source": "5e84372d8c97c4729b197b0c12286dc1.jpg",
+    "size": [
+      560,
+      601
+    ],
+    "bytes": 50038
+  },
+  {
+    "output": "assets\\site\\crispy-belly.webp",
+    "source": "0e5feba700abdbdbb14d8641680fa66e.jpg",
+    "size": [
+      1200,
+      1578
+    ],
+    "bytes": 329032
+  },
+  {
+    "output": "assets\\site\\crispy-belly-small.webp",
+    "source": "0e5feba700abdbdbb14d8641680fa66e.jpg",
+    "size": [
+      560,
+      737
+    ],
+    "bytes": 104254
+  },
+  {
+    "output": "assets\\site\\bacon-roses.webp",
+    "source": "b64f4b0f652df2ceee1f5b0b75771775.jpg",
+    "size": [
+      720,
+      960
+    ],
+    "bytes": 120730
+  },
+  {
+    "output": "assets\\site\\bacon-roses-small.webp",
+    "source": "b64f4b0f652df2ceee1f5b0b75771775.jpg",
+    "size": [
+      560,
+      747
+    ],
+    "bytes": 90964
+  },
+  {
+    "output": "assets\\site\\white-bbq.webp",
+    "source": "357aef9c205bd7fd9cb447cb55858b54.jpg",
+    "size": [
+      1200,
+      1600
+    ],
+    "bytes": 255172
+  },
+  {
+    "output": "assets\\site\\white-bbq-small.webp",
+    "source": "357aef9c205bd7fd9cb447cb55858b54.jpg",
+    "size": [
+      560,
+      747
+    ],
+    "bytes": 83578
+  },
+  {
+    "output": "assets\\site\\potatoes.webp",
+    "source": "506004543cbbc68dd5353f3e6c61ffce.jpg",
+    "size": [
+      1080,
+      810
+    ],
+    "bytes": 101350
+  },
+  {
+    "output": "assets\\site\\potatoes-small.webp",
+    "source": "506004543cbbc68dd5353f3e6c61ffce.jpg",
+    "size": [
+      560,
+      420
+    ],
+    "bytes": 42830
+  },
+  {
+    "output": "assets\\site\\fire.webp",
+    "source": "62759993341e35bb77fe7c58b962126c.jpg",
+    "size": [
+      1200,
+      1480
+    ],
+    "bytes": 63814
+  },
+  {
+    "output": "assets\\site\\fire-small.webp",
+    "source": "62759993341e35bb77fe7c58b962126c.jpg",
+    "size": [
+      560,
+      691
+    ],
+    "bytes": 24348
+  },
+  {
+    "output": "assets\\site\\grill.webp",
+    "source": "46a6be43774df7c11959c4663a70f4f2.jpg",
+    "size": [
+      1200,
+      800
+    ],
+    "bytes": 115976
+  },
+  {
+    "output": "assets\\site\\grill-small.webp",
+    "source": "46a6be43774df7c11959c4663a70f4f2.jpg",
+    "size": [
+      560,
+      373
+    ],
+    "bytes": 43088
+  },
+  {
+    "output": "assets\\site\\feedback-1.webp",
+    "source": "7bbccd9340e14c7d4774ec9ab10afd9f.jpg",
+    "size": [
+      720,
+      442
+    ],
+    "bytes": 37930
+  },
+  {
+    "output": "assets\\site\\feedback-1-small.webp",
+    "source": "7bbccd9340e14c7d4774ec9ab10afd9f.jpg",
+    "size": [
+      560,
+      344
+    ],
+    "bytes": 27760
+  },
+  {
+    "output": "assets\\site\\feedback-2.webp",
+    "source": "190d63d4514335bb6becda29315d7297.jpg",
+    "size": [
+      720,
+      1050
+    ],
+    "bytes": 47684
+  },
+  {
+    "output": "assets\\site\\feedback-2-small.webp",
+    "source": "190d63d4514335bb6becda29315d7297.jpg",
+    "size": [
+      560,
+      817
+    ],
+    "bytes": 34664
+  },
+  {
+    "output": "assets\\site\\feedback-3.webp",
+    "source": "2814e86c163b5af55b4fea01fa93a1ea.jpg",
+    "size": [
+      628,
+      694
+    ],
+    "bytes": 16264
+  },
+  {
+    "output": "assets\\site\\feedback-3-small.webp",
+    "source": "2814e86c163b5af55b4fea01fa93a1ea.jpg",
+    "size": [
+      560,
+      619
+    ],
+    "bytes": 13832
+  },
+  {
+    "output": "assets\\site\\feedback-4.webp",
+    "source": "09b5b61880864ed7e20ac3010037304e.jpg",
+    "size": [
+      720,
+      943
+    ],
+    "bytes": 63886
+  },
+  {
+    "output": "assets\\site\\feedback-4-small.webp",
+    "source": "09b5b61880864ed7e20ac3010037304e.jpg",
+    "size": [
+      560,
+      733
+    ],
+    "bytes": 46928
+  },
+  {
+    "output": "assets\\site\\feedback-5.webp",
+    "source": "42914ec49e5b7c79f5593b683b085aa5.jpg",
+    "size": [
+      720,
+      1600
+    ],
+    "bytes": 32128
+  },
+  {
+    "output": "assets\\site\\feedback-5-small.webp",
+    "source": "42914ec49e5b7c79f5593b683b085aa5.jpg",
+    "size": [
+      560,
+      1244
+    ],
+    "bytes": 24358
+  },
+  {
+    "output": "assets\\site\\feedback-6.webp",
+    "source": "eebfe22ae134fd889c320b0c84dad73e.jpg",
+    "size": [
+      720,
+      1600
+    ],
+    "bytes": 63854
+  },
+  {
+    "output": "assets\\site\\feedback-6-small.webp",
+    "source": "eebfe22ae134fd889c320b0c84dad73e.jpg",
+    "size": [
+      560,
+      1244
+    ],
+    "bytes": 44468
+  }
+]

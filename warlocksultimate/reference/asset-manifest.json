@@ -1,0 +1,518 @@
+[
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/0a32c4953a7e6c3caf15493b72c6360c.woff",
+    "file": "assets/canva/fonts/0a32c4953a7e6c3caf15493b72c6360c.woff",
+    "bytes": 113984,
+    "sha256": "7ca850242bb3beac213123cf4cfa51ae432f80c0821f9b239993c3e49da94a44"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/0bb563f2f60ffd4e62b64cb021c33776.otf",
+    "file": "assets/canva/fonts/0bb563f2f60ffd4e62b64cb021c33776.otf",
+    "bytes": 438516,
+    "sha256": "89a9a8f88a1da4cc2a96238a19239ef85e12205ea06122e226dd36932cbd482e"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/0bcf79ab4ea537bcf8b52dbf09733ea4.otf",
+    "file": "assets/canva/fonts/0bcf79ab4ea537bcf8b52dbf09733ea4.otf",
+    "bytes": 71764,
+    "sha256": "35879eb94bef73bd2fab40f0c3391c26d53844b67e7fd4a7c7ba9ef86fb96968"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/1060345c54d396e76d73f1da7ee200bd.woff2",
+    "file": "assets/canva/fonts/1060345c54d396e76d73f1da7ee200bd.woff2",
+    "bytes": 203232,
+    "sha256": "a944f637083a93abe190a1c53c2179d3da3e3f179f3debe076e1bcae375877d2"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/114c2932af378c09314d332d5b12da51.otf",
+    "file": "assets/canva/fonts/114c2932af378c09314d332d5b12da51.otf",
+    "bytes": 38988,
+    "sha256": "8a2a862ccb79951359821a3b78fa5064a11d94b95781dd516945134c667f884f"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/16907f1fe39b645759c13bcbb61875fa.otf",
+    "file": "assets/canva/fonts/16907f1fe39b645759c13bcbb61875fa.otf",
+    "bytes": 884540,
+    "sha256": "7c1aace7373d5603eb520713a8d69e71e7ed75ca95965cb3872f6a74c399eff9"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/1e90a338295d125bae28624a0533fe7f.otf",
+    "file": "assets/canva/fonts/1e90a338295d125bae28624a0533fe7f.otf",
+    "bytes": 125640,
+    "sha256": "5ac6ed6326073b6eca53d96563ba4095fc671638232f5487e6ea4f0e6aadbea7"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/2939e26d0be644944cd621be7bec5f5e.woff2",
+    "file": "assets/canva/fonts/2939e26d0be644944cd621be7bec5f5e.woff2",
+    "bytes": 24036,
+    "sha256": "ee4ec3c35803bfdbad9e7b74d5f329280312e4414bbd81c4c12e6ceb43e925a5"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/2d9e00aa76f95aee139e9831c03a0db2.woff2",
+    "file": "assets/canva/fonts/2d9e00aa76f95aee139e9831c03a0db2.woff2",
+    "bytes": 160588,
+    "sha256": "e7aa0ef58727374f6d3c767776f06fc1c363599aad6f3e3ff3e9a671456c03b7"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/3cde021dc95ee7b60203abb9c3b10636.woff",
+    "file": "assets/canva/fonts/3cde021dc95ee7b60203abb9c3b10636.woff",
+    "bytes": 27204,
+    "sha256": "8a320939209149b03fb1b0bd81da68e707456a1d41a8ac821ff5ee1e2f99ade8"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/4de29305db46625343735e840e3d27aa.otf",
+    "file": "assets/canva/fonts/4de29305db46625343735e840e3d27aa.otf",
+    "bytes": 435028,
+    "sha256": "35c0e8abf09b2f8855bb8e90ffbd5bee362c19f12a159298053ecb493332fe9a"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/4ff8a742aa834e35f10ead140b735c45.woff",
+    "file": "assets/canva/fonts/4ff8a742aa834e35f10ead140b735c45.woff",
+    "bytes": 234380,
+    "sha256": "d9394307d36a290e355439c4efb1446080e11ecfb19503733272afa91a0cfeda"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/500fa4e6a19e45195844347a425da29b.otf",
+    "file": "assets/canva/fonts/500fa4e6a19e45195844347a425da29b.otf",
+    "bytes": 41032,
+    "sha256": "dc3f393716a977bc54467fe51af181c77d10cdacedca6ea20e340586e8648b79"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/5cbe9174aa2661a9d0fe505569d5ebc0.woff2",
+    "file": "assets/canva/fonts/5cbe9174aa2661a9d0fe505569d5ebc0.woff2",
+    "bytes": 213020,
+    "sha256": "3f00dd6a9fc1bc274ebd7f9218cb5d6183a60c818ba93027d6db32806beb9c5f"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/632d09e38a7042b1bc908ddd476cb029.woff",
+    "file": "assets/canva/fonts/632d09e38a7042b1bc908ddd476cb029.woff",
+    "bytes": 202092,
+    "sha256": "5075c35f5ca9df64b1e7af9504264efbe03edc0b48ba1448d4b78e0fdddfe58f"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/6686b040773fbe6277f9614167537ac3.woff",
+    "file": "assets/canva/fonts/6686b040773fbe6277f9614167537ac3.woff",
+    "bytes": 102340,
+    "sha256": "d81ce79e10bcf5f0c38e5f139ec73bcd6edcbd04875d30f94d2842ed0aaef774"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/6a46b4da27548404b5b2639383c64461.otf",
+    "file": "assets/canva/fonts/6a46b4da27548404b5b2639383c64461.otf",
+    "bytes": 242164,
+    "sha256": "65de48e1ac82d50b1f5011809116ef7f67653eb6a57dbe2f5badb7d4ee1d506e"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/6c34650783bb5fa5d3545e44c3201228.woff",
+    "file": "assets/canva/fonts/6c34650783bb5fa5d3545e44c3201228.woff",
+    "bytes": 282688,
+    "sha256": "106d76fcd4a146d603042b941238d88d430cff478cd71fe18363dca8232d3c3b"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/6c5f12b6c7fe2b62b985f06339a9b572.otf",
+    "file": "assets/canva/fonts/6c5f12b6c7fe2b62b985f06339a9b572.otf",
+    "bytes": 623224,
+    "sha256": "00d0ecdcf488cc2318e0ebdc66cedb97fe5ea9746b22c0a7617d5e24d63d990b"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/7011f0066d6763da5cca149720035c7f.woff2",
+    "file": "assets/canva/fonts/7011f0066d6763da5cca149720035c7f.woff2",
+    "bytes": 79820,
+    "sha256": "b7682b0593ef6f6356e4e5ca1c53f681cbbb2596460cec894d00e3fc6b1788e3"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/79d14bb61301a10c73c6cb293c29b309.otf",
+    "file": "assets/canva/fonts/79d14bb61301a10c73c6cb293c29b309.otf",
+    "bytes": 440740,
+    "sha256": "edcc229e781249b3f623061f5ac3f94b5fa6b880c85876f73b09b99b23ab6223"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/7f5fd4d8af15ffddcfcc43d9532417cf.woff",
+    "file": "assets/canva/fonts/7f5fd4d8af15ffddcfcc43d9532417cf.woff",
+    "bytes": 32144,
+    "sha256": "9ff770e6e2afee8d59085aec1711bf5e184b60f3c38347f44ba22269f181d68f"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/7fc2786f9023d4d812357cb787e9ad4b.woff",
+    "file": "assets/canva/fonts/7fc2786f9023d4d812357cb787e9ad4b.woff",
+    "bytes": 237660,
+    "sha256": "58238991ae800309e7341a38c86fd1ec77c412c6ef69fccee320730541b47b67"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/881b8da5ad9b82b143ab37dcdf069c4c.woff2",
+    "file": "assets/canva/fonts/881b8da5ad9b82b143ab37dcdf069c4c.woff2",
+    "bytes": 89932,
+    "sha256": "1b7bc69fbc882a903db940f2aa08517b286c264b014ff4ed6426dba2947f8d7b"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/88a36cab6d7cfa75bff7e49535b9642a.woff2",
+    "file": "assets/canva/fonts/88a36cab6d7cfa75bff7e49535b9642a.woff2",
+    "bytes": 23052,
+    "sha256": "f5823ca749c636e66ff2bf6c14171c22965586762e376b992e8329778f91f5f1"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/8991ca1e41c36f0b3c097a0571f64870.woff",
+    "file": "assets/canva/fonts/8991ca1e41c36f0b3c097a0571f64870.woff",
+    "bytes": 26052,
+    "sha256": "7a4b8e95adef25ea0aeea7f5740f587c139dbefdc92e1d24eca523e605b0bc08"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/9340013c7d177c83df1edab0cf96ac10.woff2",
+    "file": "assets/canva/fonts/9340013c7d177c83df1edab0cf96ac10.woff2",
+    "bytes": 30896,
+    "sha256": "23d7912e30cca1831cdf2e9270ba71f9a540e37f3dd989585df54e7906537e97"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/98c4d2c0223fc8474641c77f923528e9.woff2",
+    "file": "assets/canva/fonts/98c4d2c0223fc8474641c77f923528e9.woff2",
+    "bytes": 194064,
+    "sha256": "aa9b3d1241d650c7eebe80b8a9d73450a685cad1942a4cec9c754a76ce716f1f"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/9ba82e67af11d8736418bb9db4d51714.woff2",
+    "file": "assets/canva/fonts/9ba82e67af11d8736418bb9db4d51714.woff2",
+    "bytes": 30568,
+    "sha256": "5319f216cddc06ed4f5759114ed1f49ad82bde005ba72dc22a690baa5c79187a"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/9fd726aeae98b22824f0dc8947036e77.woff",
+    "file": "assets/canva/fonts/9fd726aeae98b22824f0dc8947036e77.woff",
+    "bytes": 234696,
+    "sha256": "8a455cfeb0477705feff740c049f8cf0c43f014d7401c8e457cb3b5ebd9f5087"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/ac9b8a560f98d1757a4565a2419d33c3.woff",
+    "file": "assets/canva/fonts/ac9b8a560f98d1757a4565a2419d33c3.woff",
+    "bytes": 240632,
+    "sha256": "b92ec62c51a68e994dbf0ba1ba9bc537352bead1c59ce0c78ba5aed07e28e03a"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/b1c97ca3ccb1538ad290ddc7fb9e5999.otf",
+    "file": "assets/canva/fonts/b1c97ca3ccb1538ad290ddc7fb9e5999.otf",
+    "bytes": 263192,
+    "sha256": "81ebc3916b524007b756d91d9df13c7673ec401161f2cad161662d08dcf1cc72"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/ba843e904cb543aaa2e591970866cafb.woff",
+    "file": "assets/canva/fonts/ba843e904cb543aaa2e591970866cafb.woff",
+    "bytes": 104064,
+    "sha256": "ae0aa111e744f4a097bace9507da0bc86ca7e31ccd9fcd5e80cf6b04b7274f63"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/c19f8e9cab364abc00a750036f731e21.woff2",
+    "file": "assets/canva/fonts/c19f8e9cab364abc00a750036f731e21.woff2",
+    "bytes": 23676,
+    "sha256": "c4e8ce6caffcedc84927285e8a86d935bac7ee202c8e5309b624f501abe5f094"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/d257a7100844bc3f98c9021168b6249e.woff2",
+    "file": "assets/canva/fonts/d257a7100844bc3f98c9021168b6249e.woff2",
+    "bytes": 201132,
+    "sha256": "8af7572662b43186ff6cecd57be6c89af823350c12d790dfd0ef1458c2f62996"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/daee28464eba92254cb149feea6599e3.otf",
+    "file": "assets/canva/fonts/daee28464eba92254cb149feea6599e3.otf",
+    "bytes": 436180,
+    "sha256": "eafef8c99e94d10f17506c125e24d98a84256e0e665e6c659498eca96b19e148"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/de669392b0efa3dd9bfdbeb6f018490a.otf",
+    "file": "assets/canva/fonts/de669392b0efa3dd9bfdbeb6f018490a.otf",
+    "bytes": 41880,
+    "sha256": "4dbcb0eca6466099710c668d32d7c80b4ac9bc24521bbef1de0d399a035e23b7"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/e708e75f6212d0e6686e1c64567ff7de.woff",
+    "file": "assets/canva/fonts/e708e75f6212d0e6686e1c64567ff7de.woff",
+    "bytes": 36676,
+    "sha256": "6a8de9ecda749b05deb2c6204363503b6ccf74c53cd7f3187f13e4bae00ca136"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/f6d736a830913474eafbf6d0b332350c.woff",
+    "file": "assets/canva/fonts/f6d736a830913474eafbf6d0b332350c.woff",
+    "bytes": 26956,
+    "sha256": "994e3bbc5387e59a83b805603df7c3f4907c70604a6d9ca321adb8098ac1c0bc"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/f8f199f09526f79e87644ed227e0f651.woff2",
+    "file": "assets/canva/fonts/f8f199f09526f79e87644ed227e0f651.woff2",
+    "bytes": 194188,
+    "sha256": "c2d36a5db423d0a4a5d3a8e16e65b1e5384e476cad41c41d3e3af2622cda5813"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/fcc7b8c7fad442649ca552dce8f94418.woff2",
+    "file": "assets/canva/fonts/fcc7b8c7fad442649ca552dce8f94418.woff2",
+    "bytes": 81252,
+    "sha256": "284366abeeeb9880cfc01f31db700407530180024e8ad1c58a9ffc349c9a8993"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/fonts/ff4a8b1aa512155ef76201438a0f756f.otf",
+    "file": "assets/canva/fonts/ff4a8b1aa512155ef76201438a0f756f.otf",
+    "bytes": 239468,
+    "sha256": "0063cb5798dee733f2033f349ff88a2ab10f0cfd303c7780a196cd84cc46c84f"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/images/2d0b56e7e51cf11036ad8734bdb67e2d.png",
+    "file": "assets/canva/images/2d0b56e7e51cf11036ad8734bdb67e2d.png",
+    "bytes": 721,
+    "sha256": "c4484e230a779ba71a99656496e62cb31d2128729514c1df6f9f734353d14927"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/images/725b756a69a7d4c235070e51acd85560.png",
+    "file": "assets/canva/images/725b756a69a7d4c235070e51acd85560.png",
+    "bytes": 6245,
+    "sha256": "1d78d90d7d2c168594a2fd7998ca68d5dc72c0c60f3ebe45ff4b7fb3a74a72e1"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/images/ce79ff62b6ed2cca504ea3227de77b79.jpg",
+    "file": "assets/canva/images/ce79ff62b6ed2cca504ea3227de77b79.jpg",
+    "bytes": 168726,
+    "sha256": "6e1a3df62287e89666cc67094b40f4ba746c08283182bbe6e74cf49cb255aa34"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/images/e53c4bd8da5e491d9ab09e7cf0daf874.png",
+    "file": "assets/canva/images/e53c4bd8da5e491d9ab09e7cf0daf874.png",
+    "bytes": 8017,
+    "sha256": "5423d3d3ec024b924b3f0768f126aaaad94be5f4fc640b91d9852311a9b41f9e"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/09b5b61880864ed7e20ac3010037304e.jpg",
+    "file": "assets/canva/media/09b5b61880864ed7e20ac3010037304e.jpg",
+    "bytes": 116306,
+    "sha256": "516bd143f1f830be1f6fe1829c2216163f06d69e7e554bc74419e053f61cbb14"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/0e5feba700abdbdbb14d8641680fa66e.jpg",
+    "file": "assets/canva/media/0e5feba700abdbdbb14d8641680fa66e.jpg",
+    "bytes": 760907,
+    "sha256": "278de6a072cd729ad80e6c8cac8a1650264f59ebb7edf70bb916851a4441516f"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/190d63d4514335bb6becda29315d7297.jpg",
+    "file": "assets/canva/media/190d63d4514335bb6becda29315d7297.jpg",
+    "bytes": 94453,
+    "sha256": "5d13073c2f70dac5238fdf66189ef6312ef7e7165cc07502c5e6a354df5ca692"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/26c843dcf52b9b9afe2b91288724e6b7.jpg",
+    "file": "assets/canva/media/26c843dcf52b9b9afe2b91288724e6b7.jpg",
+    "bytes": 627455,
+    "sha256": "b68f6d58f710d59544a8ceec52a5629ccab6a871f32eda29700e889f1604c175"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/2814e86c163b5af55b4fea01fa93a1ea.jpg",
+    "file": "assets/canva/media/2814e86c163b5af55b4fea01fa93a1ea.jpg",
+    "bytes": 21579,
+    "sha256": "d5fb93ec2fe8b586b9d49b8a200d6dc349e56e8f000adba7c4604c9bfeefad1c"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/2b2777ead9248500a61615b7b28bf89b.png",
+    "file": "assets/canva/media/2b2777ead9248500a61615b7b28bf89b.png",
+    "bytes": 1400342,
+    "sha256": "42a59930c115541480d373da19cb8c710fb61b4cf37428dba94263820f01c121"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/357aef9c205bd7fd9cb447cb55858b54.jpg",
+    "file": "assets/canva/media/357aef9c205bd7fd9cb447cb55858b54.jpg",
+    "bytes": 779794,
+    "sha256": "edb34b85a2180f35c7cb3f1450cc78783276fba25fe38122635facd10763fd9b"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/402a1f67c2bf1c37df659872c995accb.jpg",
+    "file": "assets/canva/media/402a1f67c2bf1c37df659872c995accb.jpg",
+    "bytes": 550163,
+    "sha256": "b4cdaab8a9b3c8800ef4b13578eb412bb58ba62ff58ec075e51636dbfacaa3a9"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/42914ec49e5b7c79f5593b683b085aa5.jpg",
+    "file": "assets/canva/media/42914ec49e5b7c79f5593b683b085aa5.jpg",
+    "bytes": 42913,
+    "sha256": "5c2a8c967a80ba093ddb754b50c71c157ea813753958e73c0dd8df615abe82c7"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/46a6be43774df7c11959c4663a70f4f2.jpg",
+    "file": "assets/canva/media/46a6be43774df7c11959c4663a70f4f2.jpg",
+    "bytes": 266468,
+    "sha256": "9947dd0bc236e8dc7197a24cc85d55aadae5b4fefc3231cc405583658c561cf3"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/4f9aec1f3cb592585e0fe838ab9f4f84.jpg",
+    "file": "assets/canva/media/4f9aec1f3cb592585e0fe838ab9f4f84.jpg",
+    "bytes": 124860,
+    "sha256": "4e51984e60df3797e58fda044fa9601cb954c82162ab206c3dc0d7535dec0d58"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/506004543cbbc68dd5353f3e6c61ffce.jpg",
+    "file": "assets/canva/media/506004543cbbc68dd5353f3e6c61ffce.jpg",
+    "bytes": 176917,
+    "sha256": "9484bbd7543aefaaa08da3f31749d5b66c841edc467469ae77a06dc55188578b"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/5428d7ac60cbed3ef5235f448ed49191.png",
+    "file": "assets/canva/media/5428d7ac60cbed3ef5235f448ed49191.png",
+    "bytes": 767625,
+    "sha256": "bed0dfd27c21b80f4091244b4e19e767e8a6f50d47b4c6484840faa1b3c4332a"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/55759b3e7e72e3ead8f51e17f274ac00.png",
+    "file": "assets/canva/media/55759b3e7e72e3ead8f51e17f274ac00.png",
+    "bytes": 324821,
+    "sha256": "0416ae3fbd310006b0d57a7bfc4a93193fe3eef786c2374741f6d1be4072b3b7"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/5b0a86466fca1824dfb4e4928e34b95e.svg",
+    "file": "assets/canva/media/5b0a86466fca1824dfb4e4928e34b95e.svg",
+    "bytes": 450,
+    "sha256": "0d7b74df2ec4ba807adc5654114163c6b4c1bec6bfb078e94c565f5950499da0"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/5e84372d8c97c4729b197b0c12286dc1.jpg",
+    "file": "assets/canva/media/5e84372d8c97c4729b197b0c12286dc1.jpg",
+    "bytes": 66196,
+    "sha256": "f534f909de161abbc51cd08845a93b6fdda6d3a5be0e64a220d525e5afa86e44"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/62759993341e35bb77fe7c58b962126c.jpg",
+    "file": "assets/canva/media/62759993341e35bb77fe7c58b962126c.jpg",
+    "bytes": 115517,
+    "sha256": "9b3255fd05e98e22b6b00549a44a7a9540e32f8dbeea167c08f6e057fd1841f3"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/67e2db320e95e0b9b94b282e42f65876.jpg",
+    "file": "assets/canva/media/67e2db320e95e0b9b94b282e42f65876.jpg",
+    "bytes": 101260,
+    "sha256": "fdc24ebb49618f53782dc2fec4318bd8ddbf1b55ed5f420795f9ee47dae8ef20"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/698eb55c7376807f527dbe771803e868.jpg",
+    "file": "assets/canva/media/698eb55c7376807f527dbe771803e868.jpg",
+    "bytes": 122894,
+    "sha256": "663110c7c11c53230305cafd88df271c9349f99ab1c0e08bcabe680fe3339d98"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/6cd3176d6590ed2f27d03a1e09d88ce0.jpg",
+    "file": "assets/canva/media/6cd3176d6590ed2f27d03a1e09d88ce0.jpg",
+    "bytes": 160051,
+    "sha256": "e7c7a336fc92717d5b281405a157e527a338f8b842827cb1b33fbedb20bc7414"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/70139ee6e5cf87a2becef146660fba18.jpg",
+    "file": "assets/canva/media/70139ee6e5cf87a2becef146660fba18.jpg",
+    "bytes": 308670,
+    "sha256": "c96a16179350754dc4cd0760e94b50724a86540fcc87400135346aa4e9947485"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/73ee791ebc0e63dcd7286bdb660d4206.jpg",
+    "file": "assets/canva/media/73ee791ebc0e63dcd7286bdb660d4206.jpg",
+    "bytes": 54139,
+    "sha256": "323ae4690073f292c0d356dbe1cd5607b421f0cc68de062db77006266695b43a"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/7bbccd9340e14c7d4774ec9ab10afd9f.jpg",
+    "file": "assets/canva/media/7bbccd9340e14c7d4774ec9ab10afd9f.jpg",
+    "bytes": 36351,
+    "sha256": "4cb5046f75adaea54d5b73462a6e80e2c431ae9b653e05c3e25b4262d5f041a7"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/927627989c0f497178410465c7ff790f.jpg",
+    "file": "assets/canva/media/927627989c0f497178410465c7ff790f.jpg",
+    "bytes": 65566,
+    "sha256": "9a700e9f46e1bf1ce291b8a2a6e6bce6d55d695143b9243e100c3132f0e61404"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/9b9c51602fd193caf3192efeb6f03e15.jpg",
+    "file": "assets/canva/media/9b9c51602fd193caf3192efeb6f03e15.jpg",
+    "bytes": 212846,
+    "sha256": "0047d6c2bb07c4ced2a65ab5f49de3644c4ccbd83625e908fb721417fe6512e8"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/9c5e5ffa92c80e3f648811a5fdefcb24.jpg",
+    "file": "assets/canva/media/9c5e5ffa92c80e3f648811a5fdefcb24.jpg",
+    "bytes": 230255,
+    "sha256": "20b9ce71325bdb0b8cd9c862071719625c3aa2cadc5355468ec77f74ddadd6f3"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/9e70912a3525f5acac094ddb727fae3a.jpg",
+    "file": "assets/canva/media/9e70912a3525f5acac094ddb727fae3a.jpg",
+    "bytes": 108348,
+    "sha256": "60a8032be588e5903d5b78f0948a6259a627ddf4cdbbb9e40114bc252eac9041"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/abd47c25d881d779d403f6751a169cdb.jpg",
+    "file": "assets/canva/media/abd47c25d881d779d403f6751a169cdb.jpg",
+    "bytes": 512632,
+    "sha256": "c70c556a2a9cfb1dec66f9262d22dc397f8670f6f46d6d4fd617f9e0e2443ee5"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/af1ff5e7ff1c328957fd5cfac4617a39.jpg",
+    "file": "assets/canva/media/af1ff5e7ff1c328957fd5cfac4617a39.jpg",
+    "bytes": 276698,
+    "sha256": "61d716d6a156f8d4deb37915a8c500195defefecd722dba3b92e80524ebc3635"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/b64f4b0f652df2ceee1f5b0b75771775.jpg",
+    "file": "assets/canva/media/b64f4b0f652df2ceee1f5b0b75771775.jpg",
+    "bytes": 168465,
+    "sha256": "1a1f2dffdffb07c9d02d314120d38119b6f98dcdcdfac1f4f1001e2f862caf2d"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/ba47fabcecf81fdfdc8541a4d00d8c35.jpg",
+    "file": "assets/canva/media/ba47fabcecf81fdfdc8541a4d00d8c35.jpg",
+    "bytes": 76097,
+    "sha256": "06950785ba37a92135724ec698b8a6a3783194979a22b8b75abeb1896ed0f0d6"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/d232adca7b27ec99f06c4db397b9b854.jpg",
+    "file": "assets/canva/media/d232adca7b27ec99f06c4db397b9b854.jpg",
+    "bytes": 37836,
+    "sha256": "172571549e0743c3da6a7b4d4ca161a79a6a1d7cf7305cc1c8ad83ac080e8d11"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/d606b63d598ec8af626529997ec4a624.svg",
+    "file": "assets/canva/media/d606b63d598ec8af626529997ec4a624.svg",
+    "bytes": 1076,
+    "sha256": "3782fcc1d127465ffbcd985017f32a3754ea8277249ccebdc10b538a7b73c12a"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/d726307cd047bb7e0dd7bcf4a39ac52f.jpg",
+    "file": "assets/canva/media/d726307cd047bb7e0dd7bcf4a39ac52f.jpg",
+    "bytes": 106472,
+    "sha256": "f6a331c961dcf66b29dfb268d5460f37fc8aae0c39ce416b7b93830aeaef1a76"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/d993515204b2cc7819a7c677279dcc41.png",
+    "file": "assets/canva/media/d993515204b2cc7819a7c677279dcc41.png",
+    "bytes": 1181279,
+    "sha256": "cfe7425c3bb51a78952a968ccba5117098187af046815052e2fad818e5a16635"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/def4872bd2770e1d4d1106ded3549cd6.jpg",
+    "file": "assets/canva/media/def4872bd2770e1d4d1106ded3549cd6.jpg",
+    "bytes": 85612,
+    "sha256": "9b0bfc6f32b71e77aaf73de4fe71e32beb166ad4df3a4f10730277310e91b565"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/e1706e0d458a0fd784190cb16841ff53.jpg",
+    "file": "assets/canva/media/e1706e0d458a0fd784190cb16841ff53.jpg",
+    "bytes": 211205,
+    "sha256": "f40215394259cae60c56c780a04d75847d03fbbf05cd335e41ceb43bd8499447"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/edb899ef53005a17a3048327f74809a4.jpg",
+    "file": "assets/canva/media/edb899ef53005a17a3048327f74809a4.jpg",
+    "bytes": 43362,
+    "sha256": "822764ff18c95ef6d2962d14d1a9c623b8e7df2ddb07823c139b7e35c665addb"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/eebfe22ae134fd889c320b0c84dad73e.jpg",
+    "file": "assets/canva/media/eebfe22ae134fd889c320b0c84dad73e.jpg",
+    "bytes": 76902,
+    "sha256": "7e4065a94fdf3ebcb5deafd1047693c3695b485938f252b6aa0a199d95279792"
+  },
+  {
+    "source": "https://o2m8solutions.my.canva.site/warlocksultimate/_assets/media/f6f6fa76430638933607231d0b556cee.jpg",
+    "file": "assets/canva/media/f6f6fa76430638933607231d0b556cee.jpg",
+    "bytes": 103591,
+    "sha256": "9aeaf0e9868a448504efb44e316ea91eae50985ba8b5f5c96fa957b051b20dde"
+  }
+]
