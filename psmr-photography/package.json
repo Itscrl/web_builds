@@ -1,0 +1,1 @@
+{"name":"psmr-photography","private":true,"type":"module","scripts":{"dev":"node tools/serve.mjs","build":"node tools/build-ghl.mjs","release":"node tools/build-ghl.mjs --release","check":"node tools/verify.mjs"}}

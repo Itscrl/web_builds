@@ -1,0 +1,98 @@
+[
+  {
+    "number": 1,
+    "file": "01-wedding.webp",
+    "category": "wedding",
+    "width": 1600,
+    "height": 1066,
+    "source": "reference/assets/media/2c3b9a598178d46766e5857f57af14cd.jpg"
+  },
+  {
+    "number": 2,
+    "file": "02-wedding.webp",
+    "category": "wedding",
+    "width": 1600,
+    "height": 900,
+    "source": "reference/assets/media/66751148bf27468580c4a7f3916a9741.jpg"
+  },
+  {
+    "number": 3,
+    "file": "03-wedding.webp",
+    "category": "wedding",
+    "width": 1600,
+    "height": 900,
+    "source": "reference/assets/media/08e7239c4f42fbd421926a71ad1d3435.jpg"
+  },
+  {
+    "number": 4,
+    "file": "04-birthday.webp",
+    "category": "birthday",
+    "width": 800,
+    "height": 450,
+    "source": "reference/assets/media/17ca344023f913dbfa3810765546a0a5.jpg"
+  },
+  {
+    "number": 5,
+    "file": "05-birthday.webp",
+    "category": "birthday",
+    "width": 900,
+    "height": 1600,
+    "source": "reference/assets/media/13a5782e07f44669390d22bd4a883b25.jpg"
+  },
+  {
+    "number": 6,
+    "file": "06-birthday.webp",
+    "category": "birthday",
+    "width": 489,
+    "height": 799,
+    "source": "reference/assets/media/22612c2b93cefe1d4b23fc509670d360.jpg"
+  },
+  {
+    "number": 7,
+    "file": "07-event.webp",
+    "category": "event",
+    "width": 450,
+    "height": 800,
+    "source": "reference/assets/media/32ca9e0f143fa31d06bb798b3f3d497d.jpg"
+  },
+  {
+    "number": 8,
+    "file": "08-event.webp",
+    "category": "event",
+    "width": 1600,
+    "height": 900,
+    "source": "reference/assets/media/312ac1060b53b5a3a4fa369b9eee8d57.jpg"
+  },
+  {
+    "number": 9,
+    "file": "09-event.webp",
+    "category": "event",
+    "width": 1599,
+    "height": 1066,
+    "source": "reference/assets/media/a2532a9a7f7b092dae3d92fde819e5db.jpg"
+  },
+  {
+    "number": 10,
+    "file": "10-business.webp",
+    "category": "business",
+    "width": 1600,
+    "height": 900,
+    "source": "reference/assets/media/055d62a06027905d6767e8b63030ff88.jpg"
+  },
+  {
+    "number": 11,
+    "file": "11-business.webp",
+    "category": "business",
+    "width": 1600,
+    "height": 900,
+    "source": "reference/assets/media/3b427b2e05a459acb4e64fc7d70e161f.jpg"
+  },
+  {
+    "number": 12,
+    "file": "12-business.webp",
+    "category": "business",
+    "width": 900,
+    "height": 1600,
+    "source": "reference/assets/media/d7a0018a5f0c2988293765242b7fb51d.jpg"
+  }
+]
