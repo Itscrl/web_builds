@@ -1,12 +1,26 @@
+# Dependencies and local environments
 node_modules/
 .env
 .env.*
 !.env.example
+
+# Private local data and databases
 .local-data/
 *.sqlite*
-*.zip
-*.bak
-qa/
+
+# Generated build, deployment, and QA artifacts
+dist/
 gohighlevel/
 gohighlevel-simulation.html
+qa/
+*.zip
+*.zip.sha256
+*.bak
+
+# Local editor, OS, and skill caches
+.DS_Store
+Thumbs.db
+.impeccable/
 .taste-skill/
+__pycache__/
+*.pyc
