@@ -1,0 +1,13 @@
+{
+  "name": "ressukicks-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "RessuKicks shoe restoration static website with interactive before/after comparisons.",
+  "scripts": {
+    "dev": "node tools/serve.mjs",
+    "build": "node tools/build.mjs",
+    "preview": "node tools/serve.mjs --root dist",
+    "check": "node tools/check.mjs"
+  }
+}
