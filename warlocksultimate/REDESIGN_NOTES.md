@@ -1,0 +1,7 @@
+# Warlock’s — the grill spell
+
+30 October 2026. One-page redesign, based on the rendered Canva source and its actual brand language: grill spell, fires of chaos, fresh cooking and barkada feasts. An industrial BBQ direction was considered, but the user found the earlier version insufficiently aligned; the chosen direction adds ceremonial serif typography, dark wine, charcoal, antique gold, firelight and restrained arcane geometry. Food photography stays real and appetizing, rather than replacing the business with fantasy illustration.
+
+Flow: hero → six-item filtered menu → craft → original customer feedback → Albay/contact/order → footer. Keep functional shortlist, quantity controls, session persistence, copy fallback, six-image feedback viewer, direct official order form and Facebook. No checkout or CRM submission is simulated. Prices remain source-menu estimates, with the original mismatch notice; confirm them before launch. No street address or opening hours invented.
+
+New CSS firelight and orbit complement existing capped canvas embers. Motion is controlled with an accessible on/off button and respects reduced motion; full-motion preview can be explicitly enabled. Save original sources in reference/pre-redesign. No account publishing is performed. GoHighLevel package must map both static and dynamically created image URLs; local tests do not guarantee an untested live account's settings.
