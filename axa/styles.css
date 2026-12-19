@@ -1,0 +1,2201 @@
+/* ==========================================================================
+   AXA Ascendra Prime — GoHighLevel Production Stylesheet
+   Official AXA Blue (#00008F) · AXA Red Switch (#FF1721 / #D61923)
+   Ascendra Gold (#B88A2E) · Porcelain (#FAF9F6) · Midnight Navy (#07143A)
+   ========================================================================== */
+
+/* GoHighLevel Builder Wrapper Resets (Full-Bleed, Zero Phantom Gaps) */
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body:has(#axa-site) {
+  margin: 0 !important;
+  padding: 0 !important;
+  background: #FAF9F6 !important;
+  overflow-x: clip;
+}
+
+body:has(#axa-site) .c-section,
+body:has(#axa-site) .c-section > .inner,
+body:has(#axa-site) .c-row,
+body:has(#axa-site) .c-row > .inner,
+body:has(#axa-site) .c-column,
+body:has(#axa-site) .c-column > .inner,
+body:has(#axa-site) .c-custom-code,
+body:has(#axa-site) .hl_page-creator--content,
+body:has(#axa-site) #preview-container {
+  max-width: none !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+/* Scoped Design Tokens */
+#axa-site {
+  --axa-blue: #00008F;
+  --axa-blue-deep: #00006B;
+  --axa-navy: #07143A;
+  --axa-navy-card: #0F2052;
+  --axa-red: #FF1721;
+  --axa-red-cta: #D61923;
+  --axa-red-hover: #B0121B;
+  --axa-gold: #B88A2E;
+  --axa-gold-light: #E8C97E;
+
+  --surface-page: #FAF9F6;
+  --surface-white: #FFFFFF;
+  --surface-tint: #EFF3FA;
+  --surface-soft: #F5F7FC;
+
+  --ink-strong: #0A1638;
+  --ink-body: #33415C;
+  --ink-muted: #55627C;
+  --ink-on-dark: #F4F7FC;
+  --ink-on-dark-muted: #B9C7E3;
+
+  --border-subtle: rgba(10, 22, 56, 0.10);
+  --border-strong: rgba(0, 0, 143, 0.22);
+  --shadow-sm: 0 4px 16px rgba(7, 20, 58, 0.06);
+  --shadow-md: 0 14px 36px rgba(7, 20, 58, 0.10);
+  --shadow-lg: 0 24px 60px rgba(7, 20, 58, 0.14);
+
+  --font-display: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --container: 1200px;
+
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+
+  font-family: var(--font-sans);
+  color: var(--ink-body);
+  background: var(--surface-page);
+  line-height: 1.6;
+  font-size: 16px;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  position: relative;
+  overflow-x: clip;
+}
+
+:where(#axa-site) *,
+:where(#axa-site) *::before,
+:where(#axa-site) *::after {
+  box-sizing: border-box;
+}
+
+:where(#axa-site) img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+:where(#axa-site) a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:where(#axa-site) h1,
+:where(#axa-site) h2,
+:where(#axa-site) h3,
+:where(#axa-site) h4,
+:where(#axa-site) p,
+:where(#axa-site) ul,
+:where(#axa-site) ol,
+:where(#axa-site) figure {
+  margin: 0;
+}
+
+#axa-site section[id] {
+  scroll-margin-top: 86px;
+}
+
+#axa-site :focus-visible {
+  outline: 3px solid var(--axa-blue);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+#axa-site .axa-section-navy :focus-visible,
+#axa-site .axa-contact-panel :focus-visible,
+#axa-site .axa-footer :focus-visible {
+  outline-color: var(--axa-gold-light);
+}
+
+.axa-wrap {
+  width: 100%;
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Skip Link */
+.axa-skip {
+  position: absolute;
+  left: -9999px;
+  top: 12px;
+  z-index: 9999;
+  background: var(--axa-blue);
+  color: #FFFFFF;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+.axa-skip:focus {
+  left: 16px;
+}
+
+/* Top Utility Bar */
+.axa-topbar {
+  background: var(--axa-navy);
+  color: var(--ink-on-dark-muted);
+  font-size: 13px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.axa-topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 38px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+
+.axa-topbar-left,
+.axa-topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.axa-topbar-item,
+.axa-topbar-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.axa-topbar-link {
+  color: #FFFFFF;
+  font-weight: 500;
+  transition: color 0.18s ease;
+}
+
+.axa-topbar-link:hover {
+  color: var(--axa-gold-light);
+}
+
+.axa-topbar-sep {
+  color: var(--axa-red);
+  font-weight: 700;
+}
+
+/* Sticky Header */
+.axa-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(250, 249, 246, 0.94);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-subtle);
+  transition: box-shadow 200ms var(--ease-out), background-color 200ms var(--ease-out);
+}
+
+.axa-header.is-scrolled {
+  background: rgba(255, 255, 255, 0.97);
+  box-shadow: 0 8px 28px rgba(7, 20, 58, 0.08);
+}
+
+.axa-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 76px;
+}
+
+.axa-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 13px;
+  flex-shrink: 0;
+}
+
+.axa-logo-box {
+  display: inline-flex;
+  width: 44px;
+  height: 44px;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0, 0, 143, 0.22);
+  flex-shrink: 0;
+}
+
+.axa-logo-box svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.axa-logo-sm {
+  width: 40px;
+  height: 40px;
+}
+
+.axa-brand-divider {
+  width: 1px;
+  height: 30px;
+  background: rgba(10, 22, 56, 0.18);
+}
+
+.axa-ascendra-crest {
+  width: 54px;
+  height: 34px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.axa-cobrand-plaque {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  align-self: flex-start;
+  background: #FFFFFF;
+  padding: 12px 18px;
+  border-radius: 12px;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.22);
+}
+
+.axa-logo-plaque {
+  width: 52px;
+  height: 52px;
+  border-radius: 5px;
+}
+
+.axa-plaque-divider {
+  width: 1px;
+  height: 44px;
+  background: rgba(10, 22, 56, 0.16);
+  flex-shrink: 0;
+}
+
+.axa-plaque-logo {
+  width: 118px;
+  height: auto;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.axa-leader-brand-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding-bottom: 16px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.axa-ascendra-full-sm {
+  width: 126px;
+  height: auto;
+  object-fit: contain;
+}
+
+.axa-divider-light {
+  background: rgba(255, 255, 255, 0.24);
+}
+
+.axa-brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.axa-brand-name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 19px;
+  color: var(--axa-navy);
+  letter-spacing: -0.01em;
+}
+
+.axa-brand-sub {
+  font-size: 11.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--axa-gold);
+  margin-top: 2px;
+}
+
+.axa-text-white {
+  color: #FFFFFF !important;
+}
+
+.axa-text-gold {
+  color: var(--axa-gold-light) !important;
+}
+
+.axa-nav {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+
+.axa-nav a {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--ink-strong);
+  position: relative;
+  padding: 6px 0;
+  transition: color 0.18s ease;
+}
+
+.axa-nav a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: var(--axa-red);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.22s ease;
+}
+
+.axa-nav a:hover {
+  color: var(--axa-blue);
+}
+
+.axa-nav a:hover::after {
+  transform: scaleX(1);
+}
+
+.axa-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Buttons */
+.axa-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  font-family: var(--font-sans);
+  font-size: 14.5px;
+  font-weight: 700;
+  line-height: 1.2;
+  padding: 12px 22px;
+  border-radius: 10px;
+  border: 1.5px solid transparent;
+  cursor: pointer;
+  transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease, transform 140ms var(--ease-out), box-shadow 180ms var(--ease-out);
+  text-align: center;
+}
+
+.axa-btn:active {
+  transform: scale(0.975);
+}
+
+.axa-btn-lg {
+  font-size: 15.5px;
+  padding: 15px 26px;
+}
+
+.axa-btn-full {
+  width: 100%;
+}
+
+.axa-btn-primary {
+  background: var(--axa-red-cta);
+  color: #FFFFFF;
+  box-shadow: 0 8px 20px rgba(214, 25, 35, 0.22);
+}
+
+.axa-btn-ghost {
+  background: var(--surface-white);
+  color: var(--axa-blue);
+  border-color: rgba(0, 0, 143, 0.24);
+}
+
+.axa-btn-outline {
+  background: transparent;
+  color: var(--axa-navy);
+  border-color: rgba(10, 22, 56, 0.26);
+}
+
+.axa-btn-light {
+  background: #FFFFFF;
+  color: var(--axa-blue);
+  font-weight: 700;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .axa-btn-primary:hover {
+    background: var(--axa-red-hover);
+    transform: translateY(-1.5px);
+    box-shadow: 0 12px 24px rgba(214, 25, 35, 0.28);
+  }
+  .axa-btn-ghost:hover {
+    background: var(--surface-tint);
+    border-color: var(--axa-blue);
+    transform: translateY(-1px);
+  }
+  .axa-btn-outline:hover {
+    background: var(--axa-navy);
+    color: #FFFFFF;
+    border-color: var(--axa-navy);
+    transform: translateY(-1px);
+  }
+  .axa-btn-light:hover {
+    background: var(--surface-tint);
+    transform: translateY(-1.5px);
+  }
+}
+
+/* Mobile Menu Button & Drawer */
+.axa-menu-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background: var(--surface-white);
+  border: 1.5px solid var(--border-subtle);
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.axa-menu-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  width: 20px;
+}
+
+.axa-menu-bars span {
+  display: block;
+  height: 2px;
+  width: 100%;
+  background: var(--axa-navy);
+  border-radius: 2px;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.axa-menu-btn[aria-expanded="true"] .axa-menu-bars span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.axa-menu-btn[aria-expanded="true"] .axa-menu-bars span:nth-child(2) {
+  opacity: 0;
+}
+
+.axa-menu-btn[aria-expanded="true"] .axa-menu-bars span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+.axa-mobile-drawer {
+  border-top: 1px solid var(--border-subtle);
+  background: var(--surface-white);
+  box-shadow: var(--shadow-md);
+}
+
+.axa-mobile-drawer-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 16px;
+  padding-bottom: 22px;
+}
+
+.axa-mobile-drawer-inner > a:not(.axa-btn) {
+  padding: 11px 4px;
+  font-weight: 600;
+  color: var(--ink-strong);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.axa-mobile-drawer-inner > .axa-btn {
+  margin-top: 10px;
+}
+
+.axa-mobile-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 10px;
+  font-size: 13px;
+  color: var(--ink-muted);
+}
+
+.axa-mobile-meta a {
+  color: var(--axa-blue);
+  font-weight: 700;
+}
+
+/* Eyebrow & Red Switch Slash */
+.axa-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.11em;
+  color: var(--axa-blue);
+  margin-bottom: 14px;
+}
+
+.axa-eyebrow-light {
+  color: var(--axa-gold-light);
+}
+
+.axa-switch-slash {
+  display: inline-block;
+  width: 5px;
+  height: 17px;
+  background: var(--axa-red);
+  transform: skewX(-24deg);
+  border-radius: 1px;
+  flex-shrink: 0;
+}
+
+/* Headings */
+.axa-h2 {
+  font-family: var(--font-display);
+  font-size: clamp(30px, 3.6vw, 44px);
+  font-weight: 700;
+  line-height: 1.14;
+  letter-spacing: -0.02em;
+  color: var(--axa-navy);
+}
+
+.axa-h2-light {
+  color: #FFFFFF;
+}
+
+.axa-h3 {
+  font-family: var(--font-display);
+  font-size: clamp(23px, 2.4vw, 30px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  color: var(--axa-navy);
+}
+
+/* Hero Section */
+.axa-hero {
+  position: relative;
+  padding: 58px 0 72px;
+  background: linear-gradient(180deg, #FAF9F6 0%, #F1F4FA 100%);
+  overflow: hidden;
+}
+
+.axa-hero-switch {
+  position: absolute;
+  top: -80px;
+  right: 12%;
+  width: 140px;
+  height: 130%;
+  background: linear-gradient(180deg, rgba(255, 23, 33, 0.08) 0%, rgba(0, 0, 143, 0.04) 100%);
+  transform: skewX(-26deg);
+  pointer-events: none;
+}
+
+.axa-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  gap: 52px;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.axa-hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(40px, 4.9vw, 62px);
+  font-weight: 700;
+  line-height: 1.06;
+  letter-spacing: -0.025em;
+  color: var(--axa-navy);
+  margin-bottom: 22px;
+}
+
+.axa-hero-title em {
+  font-style: italic;
+  font-weight: 600;
+  color: var(--axa-blue);
+}
+
+.axa-hero-lead {
+  font-size: 18px;
+  line-height: 1.65;
+  color: var(--ink-body);
+  max-width: 560px;
+  margin-bottom: 30px;
+}
+
+.axa-hero-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 36px;
+}
+
+.axa-hero-facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.axa-fact-label {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+  margin-bottom: 4px;
+}
+
+.axa-fact-value {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--axa-navy);
+}
+
+/* Hero Visual Composition */
+.axa-hero-visual {
+  position: relative;
+  padding-bottom: 58px;
+}
+
+.axa-hero-photo-frame {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  background: var(--surface-tint);
+  aspect-ratio: 3 / 2;
+}
+
+.axa-hero-photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+}
+
+.axa-photo-switch-bar {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 74px;
+  height: 100%;
+  background: linear-gradient(115deg, transparent 48%, rgba(0, 0, 143, 0.25) 48.5%, rgba(0, 0, 143, 0.25) 56%, rgba(255, 23, 33, 0.85) 56.5%, rgba(255, 23, 33, 0.85) 62%, transparent 62.5%);
+  pointer-events: none;
+}
+
+.axa-hero-advisor-card {
+  position: absolute;
+  left: -16px;
+  right: 16px;
+  bottom: 0;
+  background: var(--surface-white);
+  border: 1px solid var(--border-subtle);
+  border-left: 4px solid var(--axa-blue);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+  box-shadow: var(--shadow-md);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.axa-advisor-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 12px;
+  object-fit: cover;
+  object-position: center top;
+  flex-shrink: 0;
+  border: 2px solid var(--surface-tint);
+}
+
+.axa-advisor-badge-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 5px;
+}
+
+.axa-mini-axa {
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  border-radius: 3px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.axa-advisor-tag {
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--axa-blue);
+}
+
+.axa-advisor-quote {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink-strong);
+  line-height: 1.42;
+  margin-bottom: 4px;
+}
+
+.axa-advisor-role {
+  font-size: 12px;
+  color: var(--ink-muted);
+}
+
+/* Value Strip */
+.axa-pillars-strip {
+  background: var(--surface-white);
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 30px 0;
+}
+
+.axa-strip-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.axa-strip-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.axa-strip-num {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--axa-red-cta);
+  padding-top: 2px;
+  flex-shrink: 0;
+}
+
+.axa-strip-item strong {
+  display: block;
+  font-size: 15px;
+  color: var(--axa-navy);
+  margin-bottom: 4px;
+}
+
+.axa-strip-item p {
+  font-size: 13.5px;
+  color: var(--ink-muted);
+  line-height: 1.5;
+}
+
+/* Shared Sections */
+.axa-section {
+  padding: 88px 0;
+  position: relative;
+}
+
+.axa-section-light {
+  background: var(--surface-page);
+}
+
+.axa-section-tint {
+  background: var(--surface-tint);
+}
+
+.axa-section-navy {
+  background: linear-gradient(135deg, #061130 0%, #0A1B4D 60%, #00007A 100%);
+  color: var(--ink-on-dark);
+  overflow: hidden;
+}
+
+.axa-navy-switch {
+  position: absolute;
+  top: 0;
+  right: 8%;
+  width: 110px;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(255, 23, 33, 0.20) 0%, rgba(255, 23, 33, 0.04) 100%);
+  transform: skewX(-24deg);
+  pointer-events: none;
+}
+
+.axa-section-head {
+  margin-bottom: 42px;
+}
+
+.axa-head-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: 32px;
+  align-items: end;
+}
+
+.axa-section-sub {
+  font-size: 16.5px;
+  color: var(--ink-body);
+  line-height: 1.65;
+}
+
+.axa-sub-light {
+  color: var(--ink-on-dark-muted);
+}
+
+/* Interactive Pillars Tabs */
+.axa-tabs-shell {
+  background: var(--surface-white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.axa-tablist {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  background: var(--surface-soft);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.axa-tab {
+  appearance: none;
+  background: transparent;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  padding: 18px 14px;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-align: center;
+  cursor: pointer;
+  transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+.axa-tab:hover {
+  background: rgba(0, 0, 143, 0.04);
+  color: var(--axa-navy);
+}
+
+.axa-tab.is-active {
+  background: var(--surface-white);
+  color: var(--axa-blue);
+  border-bottom-color: var(--axa-red);
+}
+
+.axa-tab-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: rgba(0, 0, 143, 0.06);
+  color: var(--axa-blue);
+}
+
+.axa-tab.is-active .axa-tab-icon {
+  background: var(--axa-blue);
+  color: #FFFFFF;
+}
+
+.axa-tabpanels {
+  padding: 40px 42px;
+}
+
+.axa-panel-kicker {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.10em;
+  color: var(--axa-gold);
+  margin-bottom: 10px;
+}
+
+.axa-panel-main > p {
+  font-size: 16.5px;
+  color: var(--ink-body);
+  max-width: 780px;
+  margin-top: 12px;
+  margin-bottom: 28px;
+}
+
+.axa-panel-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.95fr);
+  gap: 28px;
+  align-items: start;
+}
+
+.axa-panel-grid h4 {
+  font-size: 14px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--axa-navy);
+  margin-bottom: 14px;
+}
+
+.axa-checklist {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.axa-checklist li {
+  position: relative;
+  padding-left: 26px;
+  font-size: 15px;
+  color: var(--ink-body);
+}
+
+.axa-checklist li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 7px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: rgba(0, 0, 143, 0.12);
+  border: 2px solid var(--axa-blue);
+}
+
+.axa-panel-callout {
+  background: var(--surface-soft);
+  border: 1px solid var(--border-subtle);
+  border-left: 4px solid var(--axa-blue);
+  border-radius: var(--radius-md);
+  padding: 22px 24px;
+}
+
+.axa-panel-callout p {
+  font-size: 14.5px;
+  color: var(--ink-body);
+  margin-bottom: 10px;
+}
+
+.axa-panel-note {
+  font-size: 12.5px !important;
+  color: var(--ink-muted) !important;
+  margin-bottom: 0 !important;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.axa-panel-footer {
+  margin-top: 30px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+/* Section 3: 5 Questions Interactive Checklist */
+.axa-q5-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.axa-q5-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: var(--surface-white);
+  border: 1.5px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  cursor: pointer;
+  transition: border-color 180ms ease, box-shadow 200ms var(--ease-out), transform 200ms var(--ease-out), background-color 180ms ease;
+}
+
+.axa-q5-card.is-checked {
+  border-color: var(--axa-blue);
+  background: #F6F8FF;
+  box-shadow: 0 10px 26px rgba(0, 0, 143, 0.10);
+}
+
+.axa-q5-check {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+
+.axa-q5-card:focus-within {
+  outline: 3px solid var(--axa-blue);
+  outline-offset: 2px;
+}
+
+.axa-q5-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.axa-q5-num {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--axa-red-cta);
+}
+
+.axa-q5-toggle {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  border: 2px solid rgba(10, 22, 56, 0.28);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #FFFFFF;
+  transition: background 0.18s ease, border-color 0.18s ease;
+}
+
+.axa-q5-card.is-checked .axa-q5-toggle {
+  background: var(--axa-blue);
+  border-color: var(--axa-blue);
+}
+
+.axa-q5-card.is-checked .axa-q5-toggle::after {
+  content: '';
+  width: 6px;
+  height: 11px;
+  border: solid #FFFFFF;
+  border-width: 0 2.5px 2.5px 0;
+  transform: rotate(45deg) translate(-1px, -1px);
+}
+
+.axa-q5-question {
+  font-family: var(--font-display);
+  font-size: 20px;
+  line-height: 1.25;
+  color: var(--axa-navy);
+}
+
+.axa-q5-desc {
+  font-size: 14px;
+  color: var(--ink-muted);
+  line-height: 1.55;
+}
+
+.axa-q5-summary-card {
+  background: var(--axa-navy);
+  color: #FFFFFF;
+  border-radius: var(--radius-md);
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  border-top: 4px solid var(--axa-red);
+}
+
+.axa-q5-summary-badge {
+  display: inline-flex;
+  align-self: flex-start;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(232, 201, 126, 0.18);
+  color: var(--axa-gold-light);
+}
+
+.axa-q5-summary-card h3 {
+  font-family: var(--font-display);
+  font-size: 24px;
+  line-height: 1.2;
+  color: #FFFFFF;
+}
+
+.axa-q5-summary-card p {
+  font-size: 14.5px;
+  color: var(--ink-on-dark-muted);
+}
+
+/* Section 4: Process Steps (Deep Navy) */
+.axa-steps-grid {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  position: relative;
+  z-index: 2;
+}
+
+.axa-step-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-md);
+  padding: 30px 28px;
+}
+
+.axa-step-num {
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--axa-gold-light);
+  margin-bottom: 16px;
+}
+
+.axa-step-card h3 {
+  font-family: var(--font-display);
+  font-size: 22px;
+  color: #FFFFFF;
+  margin-bottom: 10px;
+}
+
+.axa-step-card p {
+  font-size: 15px;
+  color: var(--ink-on-dark-muted);
+  line-height: 1.62;
+}
+
+.axa-emma-bar {
+  margin-top: 34px;
+  background: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-left: 4px solid var(--axa-red);
+  border-radius: var(--radius-md);
+  padding: 26px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  position: relative;
+  z-index: 2;
+}
+
+.axa-emma-pill {
+  display: inline-block;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.10em;
+  color: var(--axa-gold-light);
+  margin-bottom: 6px;
+}
+
+.axa-emma-copy h3 {
+  font-family: var(--font-display);
+  font-size: 22px;
+  color: #FFFFFF;
+  margin-bottom: 6px;
+}
+
+.axa-emma-copy p {
+  font-size: 14.5px;
+  color: var(--ink-on-dark-muted);
+  max-width: 720px;
+}
+
+/* Section 5: Meet Our Legazpi Team */
+.axa-team-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: 28px;
+  align-items: start;
+}
+
+.axa-leader-feature {
+  background: var(--surface-white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.axa-leader-portrait {
+  aspect-ratio: 4 / 3.4;
+  overflow: hidden;
+  background: var(--axa-navy);
+}
+
+.axa-leader-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 15%;
+}
+
+.axa-leader-body {
+  padding: 28px 30px 30px;
+}
+
+.axa-leader-kicker {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--axa-gold);
+  margin-bottom: 8px;
+}
+
+.axa-leader-body h3 {
+  font-family: var(--font-display);
+  font-size: 26px;
+  color: var(--axa-navy);
+  line-height: 1.2;
+  margin-bottom: 14px;
+}
+
+.axa-leader-body p {
+  font-size: 15px;
+  color: var(--ink-body);
+  margin-bottom: 12px;
+}
+
+.axa-values-pills {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.axa-values-pills li {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--axa-blue);
+  background: var(--surface-tint);
+  border: 1px solid rgba(0, 0, 143, 0.14);
+  padding: 6px 12px;
+  border-radius: 999px;
+}
+
+.axa-photo-bento {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.axa-bento-card {
+  background: var(--surface-white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+}
+
+.axa-bento-wide {
+  grid-column: 1 / -1;
+}
+
+.axa-bento-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  object-position: center 22%;
+}
+
+.axa-bento-wide img {
+  height: 270px;
+  object-position: center 30%;
+}
+
+.axa-bento-portrait img {
+  object-position: center 14%;
+}
+
+.axa-bento-card figcaption {
+  padding: 12px 15px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-body);
+  background: var(--surface-white);
+}
+
+.axa-bento-cta {
+  background: linear-gradient(150deg, #00008F 0%, #07143A 82%);
+  color: #FFFFFF;
+  padding: 24px 22px;
+  justify-content: space-between;
+  gap: 12px;
+  border-top: 3px solid var(--axa-red);
+}
+
+.axa-bento-kicker {
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--axa-gold-light);
+}
+
+.axa-bento-cta h4 {
+  font-family: var(--font-display);
+  font-size: 21px;
+  line-height: 1.22;
+  color: #FFFFFF;
+}
+
+.axa-bento-cta p {
+  font-size: 13.5px;
+  color: var(--ink-on-dark-muted);
+  line-height: 1.55;
+}
+
+.axa-bento-cta .axa-btn {
+  align-self: flex-start;
+  margin-top: 4px;
+}
+
+/* Section 6: Flagship Consultation Studio */
+.axa-section-consult {
+  background: linear-gradient(180deg, #EFF3FA 0%, #E6ECF7 100%);
+}
+
+.axa-consult-shell {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--border-subtle);
+}
+
+.axa-contact-panel {
+  background: linear-gradient(155deg, #00008F 0%, #07143A 75%);
+  color: #FFFFFF;
+  padding: 42px 38px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  position: relative;
+}
+
+.axa-contact-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.axa-contact-unit {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 18px;
+  color: #FFFFFF;
+}
+
+.axa-contact-motto {
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--axa-gold-light);
+}
+
+.axa-contact-lead {
+  font-size: 15.5px;
+  color: var(--ink-on-dark-muted);
+  line-height: 1.62;
+}
+
+.axa-contact-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 4px;
+}
+
+.axa-contact-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.axa-contact-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.10);
+  color: var(--axa-gold-light);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.axa-contact-label {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-on-dark-muted);
+  margin-bottom: 2px;
+}
+
+.axa-contact-list strong,
+.axa-contact-strong-link {
+  display: block;
+  font-size: 15px;
+  font-weight: 700;
+  color: #FFFFFF;
+  word-break: break-word;
+}
+
+.axa-contact-strong-link:hover {
+  color: var(--axa-gold-light);
+  text-decoration: underline;
+}
+
+.axa-inline-link {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--axa-gold-light);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.axa-contact-guarantee {
+  margin-top: auto;
+  padding: 18px 20px;
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.08);
+  border-left: 3px solid var(--axa-red);
+}
+
+.axa-contact-guarantee strong {
+  display: block;
+  font-size: 14px;
+  color: #FFFFFF;
+  margin-bottom: 4px;
+}
+
+.axa-contact-guarantee p {
+  font-size: 13px;
+  color: var(--ink-on-dark-muted);
+  line-height: 1.5;
+}
+
+/* Studio Form Panel */
+.axa-studio-panel {
+  background: var(--surface-white);
+  padding: 42px 40px;
+}
+
+.axa-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.axa-form-step {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.10em;
+  color: var(--axa-red-cta);
+  margin-bottom: 4px;
+}
+
+.axa-form-head h3 {
+  font-family: var(--font-display);
+  font-size: 28px;
+  color: var(--axa-navy);
+  line-height: 1.2;
+}
+
+.axa-fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+
+.axa-label {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--axa-navy);
+  margin-bottom: 8px;
+}
+
+.axa-req {
+  color: var(--axa-red-cta);
+}
+
+.axa-chip-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.axa-chip {
+  appearance: none;
+  background: var(--surface-soft);
+  border: 1.5px solid var(--border-subtle);
+  color: var(--ink-strong);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 9px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+
+.axa-chip:hover {
+  border-color: var(--axa-blue);
+}
+
+.axa-chip.is-selected {
+  background: var(--axa-blue);
+  border-color: var(--axa-blue);
+  color: #FFFFFF;
+}
+
+.axa-form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.axa-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.axa-input {
+  width: 100%;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  color: var(--ink-strong);
+  background: var(--surface-white);
+  border: 1.5px solid rgba(10, 22, 56, 0.20);
+  border-radius: 10px;
+  padding: 12px 14px;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.axa-input:focus {
+  border-color: var(--axa-blue);
+  box-shadow: 0 0 0 3px rgba(0, 0, 143, 0.12);
+  outline: none;
+}
+
+.axa-input.is-invalid {
+  border-color: var(--axa-red-cta);
+}
+
+.axa-textarea {
+  resize: vertical;
+  min-height: 82px;
+}
+
+.axa-error {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--axa-red-cta);
+  min-height: 18px;
+  margin-top: 4px;
+}
+
+.axa-preview-box {
+  background: var(--surface-soft);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+}
+
+.axa-preview-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.axa-preview-label {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--axa-blue);
+}
+
+.axa-copy-mini {
+  appearance: none;
+  background: var(--surface-white);
+  border: 1px solid rgba(0, 0, 143, 0.24);
+  color: var(--axa-blue);
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 5px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.axa-copy-mini:hover {
+  background: var(--axa-blue);
+  color: #FFFFFF;
+}
+
+.axa-brief-output {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--ink-strong);
+  resize: none;
+  padding: 0;
+}
+
+.axa-brief-output:focus {
+  outline: none;
+}
+
+.axa-status-banner {
+  padding: 13px 16px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  background: #E8F5EE;
+  color: #0D5432;
+  border: 1px solid rgba(13, 84, 50, 0.22);
+}
+
+.axa-status-banner.is-warn {
+  background: #FFF4E5;
+  color: #7A4300;
+  border-color: rgba(122, 67, 0, 0.25);
+}
+
+.axa-form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.axa-form-actions .axa-btn-primary {
+  flex: 1 1 260px;
+}
+
+.axa-form-footnote {
+  font-size: 12.5px;
+  color: var(--ink-muted);
+  line-height: 1.5;
+}
+
+/* Section 7: FAQ */
+.axa-faq-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: 48px;
+  align-items: start;
+}
+
+.axa-faq-intro p {
+  margin-top: 14px;
+  margin-bottom: 24px;
+}
+
+.axa-faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.axa-faq-item {
+  background: var(--surface-white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.axa-faq-item[open] {
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-sm);
+}
+
+.axa-faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 20px 54px 20px 24px;
+  font-family: var(--font-display);
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--axa-navy);
+  position: relative;
+}
+
+.axa-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.axa-faq-item summary::after {
+  content: '+';
+  position: absolute;
+  right: 22px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--surface-tint);
+  color: var(--axa-blue);
+  font-family: var(--font-sans);
+  font-size: 20px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.axa-faq-item[open] summary::after {
+  content: '−';
+  background: var(--axa-blue);
+  color: #FFFFFF;
+}
+
+.axa-faq-body {
+  padding: 0 24px 22px;
+  font-size: 15px;
+  color: var(--ink-body);
+  line-height: 1.65;
+}
+
+/* Footer */
+.axa-footer {
+  background: var(--axa-navy);
+  color: var(--ink-on-dark-muted);
+  padding: 64px 0 40px;
+  border-top: 4px solid var(--axa-red);
+}
+
+.axa-footer-top {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.15fr);
+  gap: 48px;
+  padding-bottom: 42px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.axa-footer-bio {
+  margin-top: 18px;
+  font-size: 14.5px;
+  max-width: 420px;
+  line-height: 1.65;
+}
+
+.axa-footer-cols {
+  display: grid;
+  grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+  gap: 28px;
+}
+
+.axa-footer-cols h4 {
+  font-size: 12.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.10em;
+  color: var(--axa-gold-light);
+  margin-bottom: 14px;
+}
+
+.axa-footer-cols ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 14.5px;
+}
+
+.axa-footer-cols a:hover {
+  color: #FFFFFF;
+  text-decoration: underline;
+}
+
+.axa-footer-bottom {
+  padding-top: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 12.5px;
+  line-height: 1.65;
+  color: rgba(185, 199, 227, 0.85);
+}
+
+.axa-footer-bottom strong {
+  color: #FFFFFF;
+}
+
+.axa-footer-credit {
+  color: rgba(185, 199, 227, 0.65);
+}
+
+/* Motion System: Compositor-Only Hero Entrance, Scroll Reveals & Micro-Feedback */
+@keyframes axaFadeRise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes axaScaleSettle {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes axaPanelEnter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes axaDrawerIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes axaFadeOnly {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.axa-hero-copy > * {
+  animation: axaFadeRise 520ms var(--ease-out) both;
+}
+.axa-hero-copy > :nth-child(1) { animation-delay: 30ms; }
+.axa-hero-copy > :nth-child(2) { animation-delay: 85ms; }
+.axa-hero-copy > :nth-child(3) { animation-delay: 140ms; }
+.axa-hero-copy > :nth-child(4) { animation-delay: 195ms; }
+.axa-hero-copy > :nth-child(5) { animation-delay: 250ms; }
+
+.axa-hero-photo-frame {
+  animation: axaScaleSettle 620ms var(--ease-out) 110ms both;
+}
+
+.axa-hero-advisor-card {
+  animation: axaFadeRise 540ms var(--ease-out) 260ms both;
+}
+
+.axa-panel.is-active {
+  animation: axaPanelEnter 220ms var(--ease-out) both;
+}
+
+.axa-mobile-drawer:not([hidden]) {
+  animation: axaDrawerIn 240ms var(--ease-drawer) both;
+}
+
+/* Progressive-enhancement scroll reveals (visible by default if JS does not run) */
+#axa-site.axa-motion-ready [data-reveal] {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 520ms var(--ease-out), transform 520ms var(--ease-out);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+#axa-site.axa-motion-ready [data-reveal].is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.axa-bento-card img {
+  transition: transform 420ms var(--ease-out);
+}
+
+.axa-chip:active {
+  transform: scale(0.96);
+}
+
+.axa-q5-toggle {
+  transition: background-color 160ms ease, border-color 160ms ease, transform 180ms var(--ease-out);
+}
+
+.axa-q5-card.is-checked .axa-q5-toggle {
+  transform: scale(1.04);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .axa-bento-card:hover img {
+    transform: scale(1.03);
+  }
+  .axa-q5-card:hover {
+    border-color: var(--axa-blue);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-sm);
+  }
+  .axa-step-card {
+    transition: transform 220ms var(--ease-out), background-color 200ms ease, border-color 200ms ease;
+  }
+  .axa-step-card:hover {
+    transform: translateY(-2px);
+    background: rgba(255, 255, 255, 0.09);
+    border-color: rgba(255, 255, 255, 0.22);
+  }
+}
+
+/* Gentler Reduced Motion (keep comprehension fades, drop position shifts) */
+@media (prefers-reduced-motion: reduce) {
+  html:not([data-axa-motion="full"]) {
+    scroll-behavior: auto;
+  }
+  html:not([data-axa-motion="full"]) #axa-site .axa-hero-copy > *,
+  html:not([data-axa-motion="full"]) #axa-site .axa-hero-photo-frame,
+  html:not([data-axa-motion="full"]) #axa-site .axa-hero-advisor-card,
+  html:not([data-axa-motion="full"]) #axa-site .axa-panel.is-active,
+  html:not([data-axa-motion="full"]) #axa-site .axa-mobile-drawer:not([hidden]) {
+    animation-name: axaFadeOnly;
+    animation-duration: 200ms;
+    animation-delay: 0ms;
+  }
+  html:not([data-axa-motion="full"]) #axa-site.axa-motion-ready [data-reveal] {
+    transform: none;
+    transition-duration: 200ms;
+    transition-delay: 0ms;
+  }
+  html:not([data-axa-motion="full"]) #axa-site *:hover,
+  html:not([data-axa-motion="full"]) #axa-site *:active {
+    transform: none !important;
+  }
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1040px) {
+  .axa-nav {
+    display: none;
+  }
+  .axa-menu-btn {
+    display: inline-flex;
+  }
+  .axa-hero-grid,
+  .axa-head-split,
+  .axa-team-layout,
+  .axa-consult-shell,
+  .axa-faq-grid,
+  .axa-footer-top {
+    grid-template-columns: 1fr;
+  }
+  .axa-hero-visual {
+    max-width: 640px;
+    margin: 0 auto;
+    width: 100%;
+  }
+  .axa-hero-advisor-card {
+    left: 14px;
+    right: 14px;
+  }
+  .axa-strip-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .axa-tablist {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .axa-q5-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .axa-steps-grid {
+    grid-template-columns: 1fr;
+  }
+  .axa-emma-bar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 680px) {
+  .axa-wrap {
+    padding: 0 18px;
+  }
+  .axa-topbar {
+    display: none;
+  }
+  .axa-header-cta {
+    display: none;
+  }
+  .axa-brand-name {
+    font-size: 16px;
+  }
+  .axa-brand-sub {
+    font-size: 10px;
+  }
+  .axa-ascendra-crest {
+    width: 42px;
+    height: 26px;
+  }
+  .axa-logo-box {
+    width: 38px;
+    height: 38px;
+  }
+  .axa-brand {
+    gap: 9px;
+  }
+  .axa-cobrand-plaque {
+    padding: 10px 14px;
+    gap: 12px;
+  }
+  .axa-plaque-logo {
+    width: 102px;
+  }
+  .axa-hero {
+    padding: 36px 0 54px;
+  }
+  .axa-hero-facts {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .axa-hero-visual {
+    padding-bottom: 0;
+  }
+  .axa-hero-advisor-card {
+    position: static;
+    margin-top: 14px;
+    flex-direction: row;
+    align-items: flex-start;
+  }
+  .axa-advisor-avatar {
+    width: 58px;
+    height: 58px;
+  }
+  .axa-section {
+    padding: 62px 0;
+  }
+  .axa-strip-grid,
+  .axa-panel-grid,
+  .axa-q5-grid,
+  .axa-photo-bento,
+  .axa-form-row,
+  .axa-footer-cols {
+    grid-template-columns: 1fr;
+  }
+  .axa-tablist {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .axa-tabpanels {
+    padding: 26px 20px;
+  }
+  .axa-contact-panel,
+  .axa-studio-panel {
+    padding: 28px 22px;
+  }
+  .axa-bento-card img,
+  .axa-bento-wide img {
+    height: 220px;
+  }
+  .axa-faq-item summary {
+    font-size: 17px;
+    padding: 18px 48px 18px 18px;
+  }
+  .axa-faq-body {
+    padding: 0 18px 18px;
+  }
+  .axa-hero-cta-row .axa-btn {
+    width: 100%;
+  }
+  .axa-form-actions .axa-btn {
+    width: 100%;
+  }
+  .axa-leader-brand-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 390px) {
+  .axa-brand {
+    gap: 7px;
+  }
+  .axa-logo-box {
+    width: 34px;
+    height: 34px;
+  }
+  .axa-brand-divider {
+    height: 24px;
+  }
+  .axa-ascendra-crest {
+    width: 34px;
+    height: 22px;
+  }
+  .axa-brand-name {
+    font-size: 14.5px;
+  }
+  .axa-brand-sub {
+    font-size: 9px;
+    letter-spacing: 0.05em;
+  }
+  .axa-cobrand-plaque {
+    width: 100%;
+    justify-content: center;
+  }
+}
