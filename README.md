@@ -3,7 +3,7 @@
 [![Verify Web Builds](https://github.com/Itscrl/web_builds/actions/workflows/verify.yml/badge.svg)](https://github.com/Itscrl/web_builds/actions/workflows/verify.yml)
 ![Stack](https://img.shields.io/badge/Stack-HTML5%20%7C%20CSS3%20%7C%20Vanilla%20JS-2f6f4e)
 ![Runtime Dependencies](https://img.shields.io/badge/Runtime%20Dependencies-0-1f4e79)
-![Deployed Builds](https://img.shields.io/badge/Live%20Builds-5-9a4935)
+![Deployed Builds](https://img.shields.io/badge/Live%20Builds-6-9a4935)
 
 A curated portfolio repository of deployed static client and showcase websites built by **Carl James Poopalaretnam ([@Itscrl](https://github.com/Itscrl))**.
 
@@ -17,6 +17,7 @@ Click any **Live Preview** link below to explore and test the deployed build dir
 
 | Project | Domain / Focus | Key Highlights | Docs | Live Preview |
 | --- | --- | --- | --- | --- |
+| **AXA Ascendra Prime** | Financial Advisory & Insurance | Official AXA + Ascendra Prime co-branding, 5-pillar explorer, 5-question readiness check, live consultation studio, scroll animations | [axa/README.md](axa/README.md) | [Open Live Site](https://link.o2m8solutions.com/preview/e1iG8s0I500S4RsHWEg6?notrack=true&motion=on) |
 | **Djai** | Visual Artist Portfolio | 10-artwork WebP catalog, 4-category filter, keyboard lightbox, persisted light/dark mode | [djai/README.md](djai/README.md) | [Open Live Site](https://link.o2m8solutions.com/preview/95SwRK7AvSA6G3zMZWCi) |
 | **J&Z Bubble’Fresh** | Local Laundry Shop | Green/aqua circular motif, Wash/Dry/Fold explorer, local inquiry composer, native FAQs | [jz-bubblefresh/README.md](jz-bubblefresh/README.md) | [Open Live Site](https://link.o2m8solutions.com/preview/LfD3N5Wis364bgTZO0dy) |
 | **PSMR Photography** | Editorial Photography Studio | Warm ivory/olive/terracotta editorial design, 12 curated photos across 4 event categories, keyboard viewer | [psmr-photography/README.md](psmr-photography/README.md) | [Open Live Site](https://link.o2m8solutions.com/preview/iQrkW03mH7PkEr3TUrBi) |
@@ -52,14 +53,20 @@ Click any **Live Preview** link below to explore and test the deployed build dir
 - **Overview:** Atmospheric grill house redesign featuring arched menu photography, category filtering, a session-persisted Feast shortlist, a six-image customer feedback lightbox, and visibility-aware HTML5 canvas ember effects.
 - **Local Preview:** `node warlocksultimate/tools/serve.mjs` → `http://127.0.0.1:4184/`
 
+### 6. [AXA Ascendra Prime — Legazpi Financial Advisory](axa/README.md)
+- **Live Preview (Animation On):** https://link.o2m8solutions.com/preview/e1iG8s0I500S4RsHWEg6?notrack=true&motion=on
+- **Overview:** One-page financial planning knowledge and consultation inquiry site for AXA Ascendra Prime (Old Albay, Legazpi), featuring co-branded AXA + Ascendra Prime marks, an interactive 5-pillar planning explorer, a 5-question readiness checklist, authentic Legazpi team photography, a live consultation brief builder, and compositor-only scroll animations.
+- **Local Preview:** `node axa/tools/serve.mjs` → `http://127.0.0.1:4190/?motion=on`
+
 ---
 
 ## Repository Structure
 
 ```text
 web_builds/
-├── .github/workflows/verify.yml   # Automated CI verification for all 5 builds
+├── .github/workflows/verify.yml   # Automated CI verification for all 6 builds
 ├── scripts/verify-all.mjs         # Unified verification runner across all projects
+├── axa/                           # AXA Ascendra Prime financial advisory site + GHL build tools
 ├── djai/                          # Visual artist portfolio + case study
 ├── jz-bubblefresh/                # Laundry shop site + design/QA docs
 ├── psmr-photography/              # Editorial photography portfolio + QA docs
@@ -88,7 +95,7 @@ Requires **Node.js 20+** (no dependencies to install):
 node scripts/verify-all.mjs
 ```
 
-This runs source, asset, HTML anchor, CSV mapping, syntax, and static packaging checks across all five websites.
+This runs source, asset, HTML anchor, CSV mapping, syntax, and static packaging checks across all six websites.
 
 ---
 
