@@ -13,6 +13,8 @@ const checks = [
   { name: 'ressukicks (build)', script: 'ressukicks/tools/build.mjs' },
   { name: 'warlocksultimate (check)', script: 'warlocksultimate/tools/check.mjs' },
   { name: 'warlocksultimate (build)', script: 'warlocksultimate/tools/build.mjs' },
+  { name: 'axa (check)', script: 'axa/tools/check.mjs' },
+  { name: 'axa (build)', script: 'axa/tools/build.mjs' },
 ];
 
 let failed = 0;
