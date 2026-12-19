@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="AXA Logo">
+  <rect width="120" height="120" fill="#00008F"/>
+  <!-- Official AXA Red Switch ascending mathematically along the X diagonal to the upper-right edge -->
+  <polygon points="108.5,0 117.5,0 51,103 42,103" fill="#FF1721"/>
+  <!-- Bold geometric italic AXA wordmark -->
+  <g fill="#FFFFFF">
+    <!-- First A (x: 6..43, y: 58..103) -->
+    <path d="M6 103 L29.5 58 L39.5 58 L43 103 L34 103 L33.2 92 L19.6 92 L15 103 Z M22.6 84.8 L32.6 84.8 L31.6 69.2 Z"/>
+    <!-- Center X (x: 42..80, y: 58..103) -->
+    <polygon points="50.5,58 60,58 76.5,103 67,103"/>
+    <polygon points="71,58 80,58 51,103 42,103"/>
+    <!-- Second A (x: 77..114, y: 58..103) -->
+    <path d="M77 103 L100.5 58 L110.5 58 L114 103 L105 103 L104.2 92 L90.6 92 L86 103 Z M93.6 84.8 L103.6 84.8 L102.6 69.2 Z"/>
+  </g>
+</svg>
