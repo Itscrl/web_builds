@@ -10,11 +10,16 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 
+html:has(#axa-site),
 body:has(#axa-site) {
   margin: 0 !important;
   padding: 0 !important;
-  background: #FAF9F6 !important;
+  background: #07143A !important;
   overflow-x: clip;
+}
+
+body:has(#axa-site) .c-section:not(:has(#axa-site)) {
+  display: none !important;
 }
 
 body:has(#axa-site) .c-section,
@@ -28,6 +33,7 @@ body:has(#axa-site) .hl_page-creator--content,
 body:has(#axa-site) #preview-container {
   max-width: none !important;
   width: 100% !important;
+  min-height: 0 !important;
   margin: 0 !important;
   padding: 0 !important;
   border: 0 !important;
