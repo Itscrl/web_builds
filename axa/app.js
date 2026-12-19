@@ -32,6 +32,7 @@
       if (!menuToggle || !mobileDrawer) return;
       menuToggle.setAttribute('aria-expanded', 'false');
       mobileDrawer.hidden = true;
+      if (typeof syncFloatCta === 'function') syncFloatCta();
       if (restoreFocus) menuToggle.focus();
     }
 
@@ -40,6 +41,7 @@
         var expanded = menuToggle.getAttribute('aria-expanded') === 'true';
         menuToggle.setAttribute('aria-expanded', String(!expanded));
         mobileDrawer.hidden = expanded;
+        if (typeof syncFloatCta === 'function') syncFloatCta();
       });
 
       mobileDrawer.querySelectorAll('a').forEach(function (link) {
@@ -351,6 +353,43 @@
           observer.observe(el);
         }
       });
+    }
+    // 8. Mobile-Only Floating Consultation Pill (appears when no consultation CTA is visible)
+    var floatWrap = root.querySelector('#axa-float-cta');
+    var floatLink = floatWrap ? floatWrap.querySelector('a') : null;
+    var visibleCtas = new Set();
+
+    function syncFloatCta() {
+      if (!floatWrap) return;
+      var drawerOpen = mobileDrawer ? !mobileDrawer.hidden : false;
+      var shouldShow = window.scrollY > 140 && visibleCtas.size === 0 && !drawerOpen;
+      floatWrap.classList.toggle('is-visible', shouldShow);
+      floatWrap.setAttribute('aria-hidden', String(!shouldShow));
+      if (floatLink) floatLink.tabIndex = shouldShow ? 0 : -1;
+    }
+
+    if (floatWrap && 'IntersectionObserver' in window) {
+      var ctaWatchList = root.querySelectorAll(
+        '.axa-hero-cta-row, .axa-panel-footer, .axa-q5-summary-card, .axa-emma-bar, .axa-bento-cta, #consult'
+      );
+      var ctaObserver = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              visibleCtas.add(entry.target);
+            } else {
+              visibleCtas.delete(entry.target);
+            }
+          });
+          syncFloatCta();
+        },
+        { threshold: 0.05 }
+      );
+      ctaWatchList.forEach(function (el) {
+        ctaObserver.observe(el);
+      });
+      window.addEventListener('scroll', syncFloatCta, { passive: true });
+      syncFloatCta();
     }
   });
 })();
