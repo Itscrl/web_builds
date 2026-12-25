@@ -113,7 +113,7 @@
     var copyOnlyBtn = root.querySelector('#axa-copy-only');
     var mailtoBtn = root.querySelector('#axa-mailto-btn');
 
-    var selectedTopic = 'Health & Critical Illness';
+    var selectedTopic = 'Financial Advisor Career';
 
     function setTopic(topicValue) {
       var matched = false;
@@ -202,12 +202,20 @@
       var schedule = scheduleSelect ? scheduleSelect.value : 'Flexible';
       var notes = notesInput ? notesInput.value.trim() : '';
 
+      var isCareerTopic =
+        selectedTopic === 'Financial Advisor Career' ||
+        selectedTopic === 'Leadership Development';
+
+      var introLine = isCareerTopic
+        ? 'I would like to inquire about building a career / leadership path with AXA Ascendra Prime.'
+        : 'I would like to inquire about booking a financial protection consultation with AXA Ascendra Prime.';
+
       var lines = [
-        'Hello AXA Ascendra Prime Legazpi,',
-        'I would like to inquire about booking a financial planning consultation.',
+        'Hello AXA Ascendra Prime (Unit Head Mary May Guerrero & Team),',
+        introLine,
         '',
         'Name: ' + (name || '[Please add your name]'),
-        'Planning Focus: ' + selectedTopic,
+        'Inquiry Focus: ' + selectedTopic,
         'Preferred Mode: ' + format,
         'Preferred Schedule: ' + schedule
       ];

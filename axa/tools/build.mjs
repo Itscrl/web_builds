@@ -114,8 +114,8 @@ export function build({ release = false } = {}) {
 
   const bodyTracking = `<script>\n${appJs}\n</script>`;
 
-  const docTitle = 'AXA Ascendra Prime | Financial Planning — Legazpi';
-  const docDesc = 'AXA Ascendra Prime in Old Albay, Legazpi offers clear financial protection planning, honest guidance, and free consultations for families.';
+  const docTitle = 'AXA Ascendra Prime | Build Careers & Protect Lives';
+  const docDesc = 'AXA Ascendra Prime under Blessed Life | My Life Beat Branch, led by Mary May Guerrero: building Financial Advisor careers and protecting families.';
 
   const wrapHtml = (bodyContent, cssBlock, jsBlock) => `<!doctype html>
 <html lang="en">
