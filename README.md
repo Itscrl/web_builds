@@ -17,7 +17,7 @@ Click any **Live Preview** link below to explore and test the deployed build dir
 
 | Project | Domain / Focus | Key Highlights | Docs | Live Preview |
 | --- | --- | --- | --- | --- |
-| **AXA Ascendra Prime** | Financial Advisory & Insurance | Official AXA + Ascendra Prime co-branding, 5-pillar explorer, 5-question readiness check, live consultation studio, scroll animations | [axa/README.md](axa/README.md) | [Open Live Site](https://link.o2m8solutions.com/preview/e1iG8s0I500S4RsHWEg6?notrack=true&motion=on) |
+| **AXA Ascendra Prime** | Financial Advisory & Career Development | Official AXA + Ascendra Prime co-branding, Protection/Career/Leadership 3-pillar showcase, interactive career & protection explorer, live inquiry studio, scroll animations | [axa/README.md](axa/README.md) | [Open Live Site](https://link.o2m8solutions.com/preview/e1iG8s0I500S4RsHWEg6?notrack=true&motion=on) |
 | **Djai** | Visual Artist Portfolio | 10-artwork WebP catalog, 4-category filter, keyboard lightbox, persisted light/dark mode | [djai/README.md](djai/README.md) | [Open Live Site](https://link.o2m8solutions.com/preview/95SwRK7AvSA6G3zMZWCi) |
 | **J&Z Bubble’Fresh** | Local Laundry Shop | Green/aqua circular motif, Wash/Dry/Fold explorer, local inquiry composer, native FAQs | [jz-bubblefresh/README.md](jz-bubblefresh/README.md) | [Open Live Site](https://link.o2m8solutions.com/preview/LfD3N5Wis364bgTZO0dy) |
 | **PSMR Photography** | Editorial Photography Studio | Warm ivory/olive/terracotta editorial design, 12 curated photos across 4 event categories, keyboard viewer | [psmr-photography/README.md](psmr-photography/README.md) | [Open Live Site](https://link.o2m8solutions.com/preview/iQrkW03mH7PkEr3TUrBi) |
@@ -55,7 +55,7 @@ Click any **Live Preview** link below to explore and test the deployed build dir
 
 ### 6. [AXA Ascendra Prime — Legazpi Financial Advisory](axa/README.md)
 - **Live Preview (Animation On):** https://link.o2m8solutions.com/preview/e1iG8s0I500S4RsHWEg6?notrack=true&motion=on
-- **Overview:** One-page financial planning knowledge and consultation inquiry site for AXA Ascendra Prime (Old Albay, Legazpi), featuring co-branded AXA + Ascendra Prime marks, an interactive 5-pillar planning explorer, a 5-question readiness checklist, authentic Legazpi team photography, a live consultation brief builder, and compositor-only scroll animations.
+- **Overview:** One-page agency website for AXA Ascendra Prime (an Agency Unit under Blessed Life | My Life Beat Branch | AXA Philippines, led by Unit Head Mary May Guerrero) built around **Build People. Build Careers. Protect Lives.**, featuring Protection/Career/Leadership pillars, an interactive career & protection explorer, a 5-question readiness checklist, a live inquiry builder, and compositor-only animations.
 - **Local Preview:** `node axa/tools/serve.mjs` → `http://127.0.0.1:4190/?motion=on`
 
 ---

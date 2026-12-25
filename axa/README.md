@@ -2,7 +2,7 @@
 
 > **Live Preview (with Animation On):** [Open Deployed Site](https://link.o2m8solutions.com/preview/e1iG8s0I500S4RsHWEg6?notrack=true&motion=on)
 
-One-page financial planning knowledge and consultation inquiry website for **AXA Ascendra Prime** (2F, GTS Bldg., Rizal St., Old Albay, Legazpi City, Philippines). Built with AXA’s official brand palette (`#00008F` AXA Blue, `#FF1721` Red Switch, deep midnight navy, and Ascendra Prime gold), transparent co-branded logos, authentic Legazpi advisory team photography, compositor-only animations, and zero runtime dependencies.
+One-page financial advisory, career development, and consultation inquiry website for **AXA Ascendra Prime**—an Agency Unit under **Blessed Life | My Life Beat Branch | AXA Philippines**, led by **Unit Head Mary May Guerrero** (2F, GTS Bldg., Rizal St., Old Albay, Legazpi City, Philippines). Built around the positioning **Build People. Build Careers. Protect Lives.** with AXA’s official brand palette, transparent co-branded logos, authentic Legazpi team photography, compositor-only animations, and zero runtime dependencies.
 
 ---
 
